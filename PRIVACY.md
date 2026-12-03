@@ -121,7 +121,7 @@ This policy and its effective date will be updated when relevant features or dat
 
 - 사용자가 허용한 HTTPS 사이트의 로그인·비밀번호·OTP 입력 필드를 기기 내에서 인식하여 인라인 선택 목록을 표시합니다. 계정을 직접 선택해야 인증 정보를 채웁니다. 잠금 상태에서 명시적으로 허용한 사이트에는 계정명·ID·비밀번호·OTP 없이 잠금 해제 안내만 표시할 수 있습니다. Chrome에서 시크릿 모드 접근을 허용한 경우에도 동일한 검증을 적용합니다.
 - 사용자가 명시적으로 허용한 사이트의 새 비밀번호 입력창에서 확장 프로그램 생성기를 열 수 있습니다. 생성한 비밀번호를 자동으로 웹사이트나 개발자 서버로 보내지 않습니다.
-- 정렬을 위해 계정 생성·수정 시각을 암호화된 보관함에 포함할 수 있습니다. 최근 사용 정렬을 위해 성공한 자동 채우기의 불투명한 내부 계정 ID 및 시각을 로컬에 최대 1,000개 기록합니다. 이 기록은 Chrome 동기화나 개발자 서버로 보내지 않으며 방문 URL 또는 인증 정보 원문을 저장하지 않습니다. 마지막 백업 다운로드 요청과 동기화 성공 시각, 화면 언어·정렬 등의 설정도 로컬에 저장합니다.
+- 정렬을 위해 계정 생성·수정 시각을 암호화된 보관함에 포함할 수 있습니다. 최근 사용 정렬을 위해 성공한 자동 채우기의 불투명한 내부 계정 ID 및 시각을 로컬에 최대 1,000개 기록합니다. 이 기록은 Chrome 동기화나 개발자 서버로 보내지 않으며 방문 URL 또는 인증 정보 원문을 저장하지 않습니다. 이 기록은 설정에서 비활성화하거나 삭제할 수 있습니다. 시크릿 모드에서 확장 프로그램 사용을 허용한 경우에도 기록이 남을 수 있습니다. 마지막 백업 다운로드 요청과 동기화 성공 시각, 화면 언어·정렬 등의 설정도 로컬에 저장합니다.
 - 환경설정에서 마스터 비밀번호를 재확인한 후 Secure Vault의 Chrome 동기화 항목만 삭제할 수 있습니다. 현재 기기의 보관함은 유지합니다. 다른 기기의 자동 동기화를 먼저 끄고 백업해야 하며, 삭제 전파·다른 기기의 사본·이전에 내보낸 파일까지 즉시 지워진다는 보장은 없습니다.
 - GitHub 배포판은 Windows 업데이트 도우미와 고정 GitHub 릴리스 조회를 사용하며, 버전·서명 검증·설치 진행 상태만 전달합니다. Chrome 웹 스토어 빌드에는 이 도우미, Native Messaging 권한 및 GitHub 버전 조회가 포함되지 않습니다.
 
@@ -129,7 +129,7 @@ These additions apply only when the installed version includes the corresponding
 
 - On authorized HTTPS pages, login/password/OTP inputs are recognized locally to display an inline account chooser. Filling requires user selection. Locked vaults may show a generic unlock hint on explicitly approved sites, with no account names, usernames, passwords or OTPs. The same protections apply to Chrome-authorized incognito browsing.
 - On explicitly authorized sites, users can open the extension password generator from a new-password field. Generated passwords are not automatically sent to websites or developer servers.
-- Account creation/edit timestamps may be included in the encrypted vault. Successful autofill may record up to 1,000 opaque internal account IDs and timestamps in local storage for recent-use sorting. This history does not contain visited URLs or plaintext credentials and is not synced or transmitted to the developer. Backup download-request times, last successful sync time, language and sorting preferences are also stored locally.
+- Account creation/edit timestamps may be included in the encrypted vault. Successful autofill may record up to 1,000 opaque internal account IDs and timestamps in local storage for recent-use sorting. This history does not contain visited URLs or plaintext credentials and is not synced or transmitted to the developer. Users can disable or clear this history in settings. History can also be recorded if the extension is enabled in incognito mode. Backup download-request times, last successful sync time, language and sorting preferences are also stored locally.
 - After fresh master-password confirmation, users may delete only Secure Vault's Chrome sync entries while retaining the local vault. Disable automatic sync on all other devices and back up first. Deletion propagation, copies on other devices and exported backup files are not guaranteed to be erased immediately.
 - The GitHub distribution uses a Windows update helper and fixed GitHub release lookup; the bridge handles version, verification and install progress, not vault data. The Web Store build excludes that helper, Native Messaging permission and GitHub version checks.
 
