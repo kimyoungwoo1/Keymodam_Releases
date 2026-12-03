@@ -1,0 +1,113 @@
+# Secure Vault 개인정보처리방침 / Privacy Policy
+
+**시행일 / Effective date:** 2026-12-03  
+**적용 대상 / Scope:** Secure Vault Chrome 웹 스토어 버전 (v0.1.51 기준)  
+**운영자 / Publisher:** Secure Vault 개인 개발자
+
+## 한국어
+
+### 1. 처리 목적 및 정보 항목
+
+Secure Vault는 웹사이트 로그인 정보 및 시간 기반 일회용 비밀번호(TOTP)를 암호화된 보관함에서 관리하는 브라우저 확장 프로그램입니다. 다음 정보는 사용자가 요청한 인증 정보 관리 기능을 제공하는 데 필요한 범위에서 처리합니다.
+
+- 사용자가 직접 입력하거나 가져오는 계정 이름, 로그인 ID, 이메일 주소, 비밀번호, 웹사이트 URL, OTP 비밀 키 및 관련 설정, 폴더, 즐겨찾기, 메모 등 보관함 정보.
+- 보관함을 보호하기 위해 사용자가 입력하는 마스터 비밀번호 및 잠금 해제에 필요한 암호화 키 자료.
+- 현재 또는 열린 탭의 웹사이트 주소 및 탭 상태: 저장된 계정과 사이트를 비교하고 일치하는 계정과 배지를 표시하기 위한 용도입니다. 별도의 방문 기록 데이터베이스나 광고용 탐색 이력을 구축하지 않습니다.
+- 사용자가 접근을 명시적으로 허용한 HTTPS 사이트에서 제출한 로그인·비밀번호 변경 양식의 관련 입력값: 새로운 로그인 정보 또는 변경된 비밀번호를 저장할지 검토하기 위한 용도입니다. 검토 대기 정보는 암호화하여 임시 세션 저장소에 두고, 사용자 승인 후에만 보관함에 반영합니다.
+- 사용자가 선택한 백업 파일, 붙여넣은 데이터, QR 코드 이미지, 화면 캡처 및 클립보드 내용: 가져오기, OTP 등록, 복사 및 클립보드 자동 삭제 기능에 필요한 경우에만 처리합니다.
+
+### 2. 저장 및 보호 방법
+
+보관함 데이터는 사용자 기기에서 PBKDF2-SHA-256(600,000회 반복)으로 마스터 비밀번호에서 유도한 키와 AES-256-GCM을 사용하여 암호화한 뒤 Chrome 확장 프로그램의 로컬 저장소에 저장합니다. 마스터 비밀번호 자체를 보관함에 저장하거나 개발자 서버로 전송하지 않습니다.
+
+잠금 해제 상태에서는 기능 제공을 위해 데이터가 기기 메모리에서 복호화됩니다. 세션 유지 기능을 사용하는 경우 잠금 해제에 필요한 키 자료를 Chrome의 확장 프로그램 세션 저장소에 임시 보관합니다. 잠금 및 세션 만료 시 세션 키 자료를 제거하는 기능을 제공합니다. 테마, 잠금 시간, 허용 사이트 목록 및 일부 운영 메타데이터 등 보관함 외부 설정은 암호화된 보관함과 별도로 저장될 수 있습니다.
+
+### 3. Chrome 동기화 및 외부 제공
+
+사용자가 동기화를 설정하거나 직접 동기화를 요청하면 Chrome의 확장 프로그램 동기화 저장소(chrome.storage.sync)를 이용합니다. 동기화 대상은 암호화된 보관함 스냅샷과 그 무결성 및 동기화 상태를 관리하기 위한 메타데이터(버전, 수정 시각, 리비전, 해시, 인증 태그 등)입니다. 마스터 비밀번호, 평문 비밀번호, 평문 OTP 비밀 키 및 잠금 해제 세션 키 자료는 동기화 대상으로 전송하지 않습니다.
+
+Chrome 동기화가 활성화되어 있으면 Google이 제공하는 동기화 서비스를 통해 해당 데이터가 다른 기기로 전송·저장될 수 있습니다. Google의 서비스 운영 및 데이터 처리에는 [Google 개인정보처리방침](https://policies.google.com/privacy?hl=ko)이 적용됩니다. 동기화하지 않고 로컬 보관함만 사용할 수도 있습니다.
+
+개발자는 별도의 인증 정보 수집 서버를 운영하지 않으며 웹 스토어 버전은 광고, 분석 추적 또는 GitHub 버전 조회 기능을 포함하지 않습니다. 보관함의 인증 정보를 개발자에게 자동 전송하지 않습니다. 로그인 자동 채우기는 사용자가 요청한 대상 웹사이트의 관련 입력란에 인증 정보를 제공하는 기능이며, 해당 웹사이트에서 제출된 정보는 그 사이트의 정책에 따릅니다. 사용자가 내보낸 백업 파일이나 복사한 값의 이후 사용 및 공유는 사용자의 선택에 따릅니다.
+
+### 4. 권한 및 사용자 선택
+
+- storage: 암호화 보관함, 설정, 임시 세션 및 동기화 데이터 관리.
+- alarms: 자동 잠금 세션 및 인증 정보 검토 대기 상태 만료 등 관련 작업 관리.
+- activeTab, tabs: 현재 사이트 확인, 계정 일치 여부 및 배지 표시, 사용자가 요청한 QR 화면 캡처.
+- scripting: 로그인 및 OTP 자동 채우기, 사용자가 허용한 사이트의 로그인·비밀번호 변경 양식 감지.
+- 선택적 HTTPS 사이트 접근 권한: 사용자가 허용한 사이트에서만 로그인·비밀번호 변경 감지 기능 수행.
+- notifications: 인증 정보 저장 여부를 검토하도록 알림 표시.
+- clipboardRead, clipboardWrite, offscreen: QR 이미지 읽기, 인증 정보 복사, 사용자가 설정한 클립보드 자동 삭제 수행. 자동 삭제는 가능한 경우 기존에 복사한 값과 동일한지 확인한 뒤 수행하며 운영체제의 클립보드 기록이나 외부 클립보드 관리 프로그램까지 삭제하지는 않습니다.
+
+사용자는 환경설정 또는 Chrome의 확장 프로그램 설정에서 선택적 기능 및 권한을 변경하거나 해제할 수 있습니다. QR 코드 인식과 백업 가져오기는 기기에서 처리합니다.
+
+### 5. 보유 기간, 삭제 및 사용자 권리
+
+로컬 보관함은 사용자가 항목을 수정·삭제하거나 확장 프로그램을 제거하기 전까지 해당 Chrome 프로필에 보관됩니다. 사용자는 보관함에서 자신의 정보를 열람, 수정, 삭제하고 암호화 백업으로 내보낼 수 있습니다. 복구, 압축, 비밀번호 변경 및 동기화 충돌 해결을 위해 이전 암호화 사본 또는 체크포인트가 로컬에 남을 수 있습니다.
+
+동기화를 끄면 자동 동기화가 중지되지만 이미 동기화된 데이터나 다른 기기의 사본까지 즉시 삭제되는 것은 아닙니다. 동기화 데이터를 완전히 제거하려는 경우 다른 기기의 동기화 상태와 Google 계정의 Chrome 동기화 데이터 관리 기능도 확인해야 합니다. 이 버전은 개별 확장 프로그램의 원격 동기화 데이터 전체를 즉시 삭제하는 별도 기능을 제공하지 않습니다. 전체 Chrome 동기화 데이터 삭제는 다른 Chrome 데이터에도 영향을 줄 수 있으므로 주의해야 합니다. 사용자가 직접 내보낸 백업 파일도 별도로 삭제해야 합니다.
+
+개발자는 사용자의 마스터 비밀번호나 보관함을 별도로 보유하지 않으므로 분실한 마스터 비밀번호를 재설정하여 기존 암호화 보관함을 복호화할 수 없습니다. 보관함 관리 또는 개인정보 관련 문의는 아래 연락처를 이용할 수 있습니다.
+
+### 6. 제한적 사용 및 제3자 판매 금지
+
+사용자 정보는 공개된 전용 목적인 인증 정보 관리에 필요한 범위에서만 사용합니다. 사용자 데이터를 판매하거나 광고 목적, 데이터 중개, 신용도 평가 또는 대출 목적으로 이용·제공하지 않습니다. 개발자는 보관함을 임의로 열람하지 않습니다. 적용 법령상 요구되거나 Chrome 웹 스토어 정책에서 허용하는 경우를 제외하고 공개된 목적 외의 제3자 제공을 하지 않습니다.
+
+Secure Vault가 Google API로부터 받은 정보를 사용하는 방식은 [Chrome 웹 스토어 사용자 데이터 정책 및 Limited Use 요구사항](https://developer.chrome.com/docs/webstore/program-policies/limited-use)을 준수합니다.
+
+### 7. 문의 및 방침 변경
+
+개인정보 처리 관련 문의는 Chrome 웹 스토어 Secure Vault 등록 페이지에 표시되는 게시자의 연락처 이메일로 접수할 수 있습니다. 문의 시 마스터 비밀번호, 실제 로그인 비밀번호, OTP 비밀 키 또는 보관함 백업을 보내지 마십시오.
+
+기능이나 데이터 처리 방식이 변경되면 본 문서의 내용 및 시행일을 갱신하고, 필요한 경우 확장 프로그램 및 스토어의 공개 정보를 통해 안내합니다.
+
+---
+
+## English
+
+### 1. Purpose and data handled
+
+Secure Vault is a browser extension for managing website login credentials and time-based one-time passwords (TOTP) in an encrypted vault. It processes information necessary for this purpose: user-provided account names, usernames, email addresses, passwords, website URLs, TOTP secrets and settings, folders, favorites and notes; the master password and key material needed to unlock the vault; current/open tab URLs and tab state for account matching and badges; submitted login or password-change form values on HTTPS sites explicitly authorized by the user; and user-selected backup files, pasted data, QR images, screenshots and clipboard contents when required by the requested feature.
+
+The extension does not maintain a separate browsing-history database for advertising or tracking. Detected login/password-change candidates are temporarily stored in encrypted session storage for review and are added to the vault only after user approval.
+
+### 2. Local storage and security
+
+Vault data is encrypted on the user's device using AES-256-GCM with a key derived from the master password through PBKDF2-SHA-256 (600,000 iterations), then stored in Chrome extension local storage. The master password itself is not stored in the vault or sent to a developer server.
+
+When unlocked, vault data is decrypted in device memory. If session persistence is enabled, necessary key material is temporarily held in Chrome extension session storage and removed on lock or session expiration. Settings such as theme, lock duration, approved sites and certain operational metadata may be stored separately from the encrypted vault.
+
+### 3. Synchronization and sharing
+
+When the user enables or requests synchronization, Secure Vault uses Chrome extension sync storage (chrome.storage.sync). It stores encrypted vault snapshots and operational metadata necessary to verify integrity and synchronize revisions, including timestamps, hashes and authentication tags. Master passwords, plaintext credentials, plaintext TOTP secrets and session decryption keys are not sent to sync storage.
+
+When Chrome synchronization is enabled, Google may store and transfer these encrypted snapshots and metadata between devices. Google's processing is subject to the [Google Privacy Policy](https://policies.google.com/privacy). Users may choose local-only operation.
+
+The developer does not operate a separate credential collection server. The Web Store build has no advertising, analytics tracking or GitHub release-check feature. It does not automatically send vault credentials to the developer. User-requested autofill provides credentials to the intended website's fields; information submitted to that website is subject to its own policies. Users control the subsequent handling of exported backups and copied values.
+
+### 4. Permissions and choices
+
+Storage supports vaults, preferences, sessions and sync. Alarms support session and review expiration. ActiveTab and tabs support site matching, badges and requested QR capture. Scripting provides autofill and authorized login/password-change detection. Optional HTTPS host access is requested for user-authorized sites. Notifications allow users to review detected credentials. Clipboard and offscreen permissions support QR image reading, copying and optional clipboard clearing. Clipboard cleanup is best-effort and does not erase operating-system clipboard history or third-party clipboard managers.
+
+Users can disable optional features or revoke permissions in extension or Chrome settings. QR recognition and backup import take place on the device.
+
+### 5. Retention, deletion and access
+
+The local vault remains in the Chrome profile until the user edits/deletes entries or removes the extension. Users can view, modify, delete and export their credentials. Encrypted recovery copies and synchronization checkpoints may remain locally for recovery, compression, rekeying and conflict resolution.
+
+Disabling automatic sync does not immediately erase previously synced data or other device copies. For complete removal, users should also review other devices and their Google account's Chrome sync data controls. This version does not provide a dedicated immediate purge of all remote extension sync data. Clearing all Chrome sync data may affect other Chrome data. Exported backup files must be deleted separately by the user.
+
+The developer does not hold a recovery copy of the master password or vault and cannot decrypt the vault after loss of its master password.
+
+### 6. Limited Use
+
+User data is used only for the disclosed credential-management purpose. It is not sold or used for advertising, data brokerage, credit assessment or lending. The developer does not access users' vaults. Data is not transferred for unrelated purposes except where required by applicable law or permitted under the Chrome Web Store policies.
+
+Secure Vault's use of information received from Google APIs complies with the [Chrome Web Store User Data Policy, including the Limited Use requirements](https://developer.chrome.com/docs/webstore/program-policies/limited-use).
+
+### 7. Contact and changes
+
+For privacy inquiries, use the publisher contact email displayed on the Secure Vault Chrome Web Store listing. Never send master passwords, actual login passwords, TOTP secrets or vault backup files in support requests.
+
+This policy and its effective date will be updated when relevant features or data handling change, with additional in-product or store disclosures as needed.
