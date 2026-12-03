@@ -19,6 +19,12 @@
 4. 확장 프로그램을 열고 마스터 비밀번호를 설정하거나 기존 암호화 백업을 복원합니다. / Create your master password or restore an encrypted backup.
 5. 가져오기, 동기화, 자동 채우기 권한은 필요한 경우에만 설정합니다. / Import, sync and site permissions are optional.
 
+## 최초 자동 채우기 권한 설정 / First-run autofill permission setup (v0.1.60+)
+
+최초 Chrome 확장 프로그램 등록 후 권한 안내 창이 열립니다. 저장된 사이트만 허용하거나, 앞으로 추가하는 사이트까지 자동 적용할 모든 HTTPS 권한을 선택할 수 있습니다. Chrome의 권한 요청에서 직접 승인해야 하며, 나중에 설정해도 됩니다. 기존 사용자는 새 버전에서 보관함을 열 때 안내를 받을 수 있습니다. 권한을 다시 설정하려면 환경설정 → 인라인 자동 채우기 → 권한 설정 다시 열기를 사용하세요. 아이콘 표시에는 저장된 HTTPS URL 일치와 잠금 해제 세션이 필요하며, 시크릿 모드는 Chrome에서 별도로 허용해야 합니다.
+
+After first registration, select saved-site-only access or optional all-HTTPS access for future saved sites. Approve the Chrome consent prompt or skip. Reopen the permission setup in Settings. Exact HTTPS matching and session safeguards remain in effect.
+
 ## 일반 계정 CSV 일괄 등록 / Bulk account CSV import (v0.1.59+)
 
 보관함 → CSV 등록 또는 관리 → 계정 CSV 일괄 등록에서 CSV 양식을 다운로드하거나 기존 CSV를 선택합니다. / Use Vault → Import CSV or Manage → Bulk CSV account import.
