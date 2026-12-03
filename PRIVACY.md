@@ -134,3 +134,10 @@ These additions apply only when the installed version includes the corresponding
 - The GitHub distribution uses a Windows update helper and fixed GitHub release lookup; the bridge handles version, verification and install progress, not vault data. The Web Store build excludes that helper, Native Messaging permission and GitHub version checks.
 
 The original Limited Use commitment continues to apply.
+
+
+## v0.1.64 연속 자동 채우기 / Continued autofill
+
+사용자가 인라인 목록에서 계정을 직접 선택하여 ID 채우기를 완료한 경우, 해당 선택을 같은 활성 탭과 정확히 일치하는 HTTPS 출처에 한해 최대 90초 동안 메모리에만 유지할 수 있습니다. 이후 안전한 빈 비밀번호 및 TOTP 입력 필드를 각각 한 번 채웁니다. 자동 제출은 하지 않습니다. 이 기능은 설정에서 끌 수 있으며, 잠금, 사이트 권한 취소, 탭 변경, 다른 출처로 이동 또는 수동 입력 시 연속 채우기를 종료합니다. 선택 상태에 평문 비밀번호나 OTP 값을 보관하지 않으며, 개발자 서버로 전송하거나 동기화하지 않습니다. 이 안내는 해당 기능이 포함된 버전에 한합니다.
+
+After a user explicitly selects an account and fills its ID, the extension may retain that selection in memory for up to 90 seconds, scoped to the same active tab and exact HTTPS origin. It may fill an eligible empty password and TOTP field once each, without submitting the form. Users can disable this feature in settings. Locking, revocation, switching tabs, navigating to another origin, or manual field input ends continuation. The continuation state does not store plaintext passwords or OTP codes and is not synced or sent to the developer. This notice applies only to builds containing the feature.
