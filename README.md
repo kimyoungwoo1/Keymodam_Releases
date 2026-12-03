@@ -19,6 +19,20 @@
 4. 확장 프로그램을 열고 마스터 비밀번호를 설정하거나 기존 암호화 백업을 복원합니다. / Create your master password or restore an encrypted backup.
 5. 가져오기, 동기화, 자동 채우기 권한은 필요한 경우에만 설정합니다. / Import, sync and site permissions are optional.
 
+## 일반 계정 CSV 일괄 등록 / Bulk account CSV import (v0.1.59+)
+
+보관함 → CSV 등록 또는 관리 → 계정 CSV 일괄 등록에서 CSV 양식을 다운로드하거나 기존 CSV를 선택합니다. / Use Vault → Import CSV or Manage → Bulk CSV account import.
+
+```csv
+name,url,username,password,otp,folder,note,favorite
+Example,https://example.test,demo,example-password,,Work,,0
+```
+
+- 한글 및 영문 헤더를 지원합니다. 예: 항목명, URL, 아이디, 비밀번호, OTP 비밀키, 폴더, 메모, 즐겨찾기.
+- ID, 비밀번호, OTP 설정 키 중 하나 이상이 필요합니다. 최대 1,000개 / 5 MB. Excel에서는 CSV UTF-8로 저장하세요. / At least one ID, password or OTP setup key per row. Max 1,000 rows / 5 MB.
+- 미리보기에서 선택한 항목만 등록합니다. 기존 비밀번호는 덮어쓰지 않으며 중복 항목은 제외합니다. / Only selected entries are saved. Existing passwords are not overwritten.
+- CSV에는 평문 인증 정보가 있을 수 있으므로 공유하지 말고 안전하게 보관하거나 삭제하세요. / CSV may contain plaintext credentials. Keep it private.
+
 ## 업데이트 및 데이터 이전 / Updating and migration
 
 - Preview and Web Store builds are distinct extension identities. Export an encrypted backup in the source build, restore in the target build and verify account count and test OTPs before removing the source.
