@@ -141,3 +141,10 @@ The original Limited Use commitment continues to apply.
 사용자가 인라인 목록에서 계정을 직접 선택하여 ID 채우기를 완료한 경우, 해당 선택을 같은 활성 탭과 정확히 일치하는 HTTPS 출처에 한해 최대 90초 동안 메모리에만 유지할 수 있습니다. 이후 안전한 빈 비밀번호 및 TOTP 입력 필드를 각각 한 번 채웁니다. 자동 제출은 하지 않습니다. 이 기능은 설정에서 끌 수 있으며, 잠금, 사이트 권한 취소, 탭 변경, 다른 출처로 이동 또는 수동 입력 시 연속 채우기를 종료합니다. 선택 상태에 평문 비밀번호나 OTP 값을 보관하지 않으며, 개발자 서버로 전송하거나 동기화하지 않습니다. 이 안내는 해당 기능이 포함된 버전에 한합니다.
 
 After a user explicitly selects an account and fills its ID, the extension may retain that selection in memory for up to 90 seconds, scoped to the same active tab and exact HTTPS origin. It may fill an eligible empty password and TOTP field once each, without submitting the form. Users can disable this feature in settings. Locking, revocation, switching tabs, navigating to another origin, or manual field input ends continuation. The continuation state does not store plaintext passwords or OTP codes and is not synced or sent to the developer. This notice applies only to builds containing the feature.
+
+
+## v0.1.65 연속 자동 채우기 개선 / Continued autofill improvements
+
+사용자가 허용된 사이트의 ID 입력창에 직접 입력한 후 클릭, Tab 또는 Enter로 진행할 때, 입력된 ID를 같은 HTTPS 출처의 저장 계정과 기기 내부에서 정확히 비교할 수 있습니다. 일치하는 계정이 하나일 때만 기존 연속 자동 채우기 기능을 시작합니다. ID 비교값은 개발자 서버에 보내거나 동기화하지 않으며, 연속 채우기 상태는 메모리에만 유지됩니다. 기존 잠금, 사이트 접근 권한, 유효 시간과 자동 제출 금지 조건은 그대로 적용됩니다.
+
+After a trusted username edit followed by a user click, Tab or Enter, the entered username may be compared locally with saved accounts for the exact HTTPS origin. Continuation starts only for one exact match. The comparison value is not sent to the developer or synced; continuation state remains in memory. Existing lock, site permission, time limit and no-submit safeguards apply.
