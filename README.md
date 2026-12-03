@@ -15,7 +15,7 @@
 
 1. 위 릴리스에서 실제 게시된 `SecureVault-Setup.exe`를 확인하고 내려받습니다. / Obtain the actual published setup asset from the release page.
 2. 설치 출처와 보안 경고를 확인합니다. / Verify the source and security warnings.
-3. 설치 후 열린 `chrome://extensions`에서 개발자 모드 → 압축해제된 확장 프로그램 로드 → 안내된 경로를 선택합니다. / Enable Developer mode, Load unpacked, choose the setup's displayed path (`%LOCALAPPDATA%\SecureVault\extension-sync`).
+3. v0.1.62 이후 설치 콘솔의 1단계에서 Chrome 프로필을 선택하고 주소창에 복사된 `chrome://extensions/`를 붙여넣습니다. 관리 페이지가 열리면 콘솔에서 Enter를 눌러 등록용 폴더 경로를 복사합니다. 개발자 모드 → 압축해제된 확장 프로그램 로드 → 폴더 선택 창에서 복사된 경로를 붙여넣습니다. 이전 버전에서는 주소를 직접 입력하세요. / From v0.1.62, paste the copied management URL into the chosen Chrome profile, return to the setup console and press Enter to copy the registration folder (`%LOCALAPPDATA%\SecureVault\extension-sync`), then use Developer mode → Load unpacked. For older versions, enter the management URL manually.
 4. 확장 프로그램을 열고 마스터 비밀번호를 설정하거나 기존 암호화 백업을 복원합니다. / Create your master password or restore an encrypted backup.
 5. 가져오기, 동기화, 자동 채우기 권한은 필요한 경우에만 설정합니다. / Import, sync and site permissions are optional.
 
