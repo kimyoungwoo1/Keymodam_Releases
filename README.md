@@ -1,4 +1,6 @@
-# Secure Vault — Password & OTP Manager
+# Keymodam (키모담) — Password & OTP Manager
+
+Formerly Secure Vault / 기존 Secure Vault의 새 이름입니다. v1.0.4부터 Keymodam으로 표시됩니다. 기존 설치형 사용자는 재설치 없이 업데이트하며, 기존 웹스토어 등록 항목의 업데이트는 동일한 확장 프로그램 ID를 유지합니다.
 
 웹사이트 로그인 정보와 TOTP를 로컬 암호화 보관함에서 관리합니다. / Manage website credentials and TOTP in a locally encrypted vault.
 
@@ -13,7 +15,7 @@
 
 ## 설치 / Installation (Windows 10/11)
 
-1. 위 릴리스에서 실제 게시된 `SecureVault-Setup.exe`를 확인하고 내려받습니다. / Obtain the actual published setup asset from the release page.
+1. 위 릴리스에서 실제 게시된 `Keymodam-Setup.exe` (기존 `SecureVault-Setup.exe` 링크도 유지)를 확인하고 내려받습니다. / Obtain the actual published setup asset from the release page.
 2. 설치 출처와 보안 경고를 확인합니다. / Verify the source and security warnings.
 3. v0.1.62 이후 설치 콘솔의 1단계에서 Chrome 프로필을 선택하고 주소창에 복사된 `chrome://extensions/`를 붙여넣습니다. 관리 페이지가 열리면 콘솔에서 Enter를 눌러 등록용 폴더 경로를 복사합니다. 개발자 모드 → 압축해제된 확장 프로그램 로드 → 폴더 선택 창에서 복사된 경로를 붙여넣습니다. 이전 버전에서는 주소를 직접 입력하세요. / From v0.1.62, paste the copied management URL into the chosen Chrome profile, return to the setup console and press Enter to copy the registration folder (`%LOCALAPPDATA%\SecureVault\extension-sync`), then use Developer mode → Load unpacked. For older versions, enter the management URL manually.
 4. 확장 프로그램을 열고 마스터 비밀번호를 설정하거나 기존 암호화 백업을 복원합니다. / Create your master password or restore an encrypted backup.
@@ -40,6 +42,8 @@ Example,https://example.test,demo,example-password,,Work,,0
 - CSV에는 평문 인증 정보가 있을 수 있으므로 공유하지 말고 안전하게 보관하거나 삭제하세요. / CSV may contain plaintext credentials. Keep it private.
 
 ## 업데이트 및 데이터 이전 / Updating and migration
+
+- v1.0.4: Keymodam is a brand change, not a new vault. Keep the existing registered extension and update normally. For older path-derived installations and transfers between Windows and Web Store builds, follow the encrypted backup migration guidance below.
 
 - Preview and Web Store builds are distinct extension identities. Export an encrypted backup in the source build, restore in the target build and verify account count and test OTPs before removing the source.
 - The Windows updater checks signed release metadata and the archive digest. The Web Store build uses Chrome updates and does not include the native updater.
