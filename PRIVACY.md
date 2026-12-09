@@ -1,14 +1,17 @@
-# Secure Vault 개인정보처리방침 / Privacy Policy
+# Keymodam (키모담) 개인정보처리방침 / Privacy Policy
+
+기존 Secure Vault의 새 제품명입니다. / Keymodam is the new name of Secure Vault.
 
 **시행일 / Effective date:** 2026-12-03  
-**적용 대상 / Scope:** Secure Vault Chrome 웹 스토어 버전 v0.1.51 및 후속 버전 (아래 버전별 추가 안내 참조)  
-**운영자 / Publisher:** Secure Vault 개인 개발자
+**제품명 변경 안내 / Brand notice:** 2026-12-09  
+**적용 대상 / Scope:** Keymodam (기존 Secure Vault) Chrome 웹 스토어 버전 v0.1.51 및 후속 버전 (아래 버전별 추가 안내 참조)  
+**운영자 / Publisher:** Keymodam 개인 개발자
 
 ## 한국어
 
 ### 1. 처리 목적 및 정보 항목
 
-Secure Vault는 웹사이트 로그인 정보 및 시간 기반 일회용 비밀번호(TOTP)를 암호화된 보관함에서 관리하는 브라우저 확장 프로그램입니다. 다음 정보는 사용자가 요청한 인증 정보 관리 기능을 제공하는 데 필요한 범위에서 처리합니다.
+Keymodam는 웹사이트 로그인 정보 및 시간 기반 일회용 비밀번호(TOTP)를 암호화된 보관함에서 관리하는 브라우저 확장 프로그램입니다. 다음 정보는 사용자가 요청한 인증 정보 관리 기능을 제공하는 데 필요한 범위에서 처리합니다.
 
 - 사용자가 직접 입력하거나 가져오는 계정 이름, 로그인 ID, 이메일 주소, 비밀번호, 웹사이트 URL, OTP 비밀 키 및 관련 설정, 폴더, 즐겨찾기, 메모 등 보관함 정보.
 - 보관함을 보호하기 위해 사용자가 입력하는 마스터 비밀번호 및 잠금 해제에 필요한 암호화 키 자료.
@@ -54,11 +57,11 @@ Chrome 동기화가 활성화되어 있으면 Google이 제공하는 동기화 �
 
 사용자 정보는 공개된 전용 목적인 인증 정보 관리에 필요한 범위에서만 사용합니다. 사용자 데이터를 판매하거나 광고 목적, 데이터 중개, 신용도 평가 또는 대출 목적으로 이용·제공하지 않습니다. 개발자는 보관함을 임의로 열람하지 않습니다. 적용 법령상 요구되거나 Chrome 웹 스토어 정책에서 허용하는 경우를 제외하고 공개된 목적 외의 제3자 제공을 하지 않습니다.
 
-Secure Vault가 Google API로부터 받은 정보를 사용하는 방식은 [Chrome 웹 스토어 사용자 데이터 정책 및 Limited Use 요구사항](https://developer.chrome.com/docs/webstore/program-policies/limited-use)을 준수합니다.
+Keymodam가 Google API로부터 받은 정보를 사용하는 방식은 [Chrome 웹 스토어 사용자 데이터 정책 및 Limited Use 요구사항](https://developer.chrome.com/docs/webstore/program-policies/limited-use)을 준수합니다.
 
 ### 7. 문의 및 방침 변경
 
-개인정보 처리 관련 문의는 Chrome 웹 스토어 Secure Vault 등록 페이지에 표시되는 게시자의 연락처 이메일로 접수할 수 있습니다. 문의 시 마스터 비밀번호, 실제 로그인 비밀번호, OTP 비밀 키 또는 보관함 백업을 보내지 마십시오.
+개인정보 처리 관련 문의는 Chrome 웹 스토어 Keymodam 등록 페이지에 표시되는 게시자의 연락처 이메일로 접수할 수 있습니다. 문의 시 마스터 비밀번호, 실제 로그인 비밀번호, OTP 비밀 키 또는 보관함 백업을 보내지 마십시오.
 
 기능이나 데이터 처리 방식이 변경되면 본 문서의 내용 및 시행일을 갱신하고, 필요한 경우 확장 프로그램 및 스토어의 공개 정보를 통해 안내합니다.
 
@@ -68,7 +71,7 @@ Secure Vault가 Google API로부터 받은 정보를 사용하는 방식은 [Chr
 
 ### 1. Purpose and data handled
 
-Secure Vault is a browser extension for managing website login credentials and time-based one-time passwords (TOTP) in an encrypted vault. It processes information necessary for this purpose: user-provided account names, usernames, email addresses, passwords, website URLs, TOTP secrets and settings, folders, favorites and notes; the master password and key material needed to unlock the vault; current/open tab URLs and tab state for account matching and badges; submitted login or password-change form values on HTTPS sites explicitly authorized by the user; and user-selected backup files, pasted data, QR images, screenshots and clipboard contents when required by the requested feature.
+Keymodam is a browser extension for managing website login credentials and time-based one-time passwords (TOTP) in an encrypted vault. It processes information necessary for this purpose: user-provided account names, usernames, email addresses, passwords, website URLs, TOTP secrets and settings, folders, favorites and notes; the master password and key material needed to unlock the vault; current/open tab URLs and tab state for account matching and badges; submitted login or password-change form values on HTTPS sites explicitly authorized by the user; and user-selected backup files, pasted data, QR images, screenshots and clipboard contents when required by the requested feature.
 
 The extension does not maintain a separate browsing-history database for advertising or tracking. Detected login/password-change candidates are temporarily stored in encrypted session storage for review and are added to the vault only after user approval.
 
@@ -80,7 +83,7 @@ When unlocked, vault data is decrypted in device memory. If session persistence 
 
 ### 3. Synchronization and sharing
 
-When the user enables or requests synchronization, Secure Vault uses Chrome extension sync storage (chrome.storage.sync). It stores encrypted vault snapshots and operational metadata necessary to verify integrity and synchronize revisions, including timestamps, hashes and authentication tags. Master passwords, plaintext credentials, plaintext TOTP secrets and session decryption keys are not sent to sync storage.
+When the user enables or requests synchronization, Keymodam uses Chrome extension sync storage (chrome.storage.sync). It stores encrypted vault snapshots and operational metadata necessary to verify integrity and synchronize revisions, including timestamps, hashes and authentication tags. Master passwords, plaintext credentials, plaintext TOTP secrets and session decryption keys are not sent to sync storage.
 
 When Chrome synchronization is enabled, Google may store and transfer these encrypted snapshots and metadata between devices. Google's processing is subject to the [Google Privacy Policy](https://policies.google.com/privacy). Users may choose local-only operation.
 
@@ -104,11 +107,11 @@ The developer does not hold a recovery copy of the master password or vault and 
 
 User data is used only for the disclosed credential-management purpose. It is not sold or used for advertising, data brokerage, credit assessment or lending. The developer does not access users' vaults. Data is not transferred for unrelated purposes except where required by applicable law or permitted under the Chrome Web Store policies.
 
-Secure Vault's use of information received from Google APIs complies with the [Chrome Web Store User Data Policy, including the Limited Use requirements](https://developer.chrome.com/docs/webstore/program-policies/limited-use).
+Keymodam's use of information received from Google APIs complies with the [Chrome Web Store User Data Policy, including the Limited Use requirements](https://developer.chrome.com/docs/webstore/program-policies/limited-use).
 
 ### 7. Contact and changes
 
-For privacy inquiries, use the publisher contact email displayed on the Secure Vault Chrome Web Store listing. Never send master passwords, actual login passwords, TOTP secrets or vault backup files in support requests.
+For privacy inquiries, use the publisher contact email displayed on the Keymodam Chrome Web Store listing. Never send master passwords, actual login passwords, TOTP secrets or vault backup files in support requests.
 
 This policy and its effective date will be updated when relevant features or data handling change, with additional in-product or store disclosures as needed.
 
@@ -122,7 +125,7 @@ This policy and its effective date will be updated when relevant features or dat
 - 사용자가 허용한 HTTPS 사이트의 로그인·비밀번호·OTP 입력 필드를 기기 내에서 인식하여 인라인 선택 목록을 표시합니다. 계정을 직접 선택해야 인증 정보를 채웁니다. 잠금 상태에서 명시적으로 허용한 사이트에는 계정명·ID·비밀번호·OTP 없이 잠금 해제 안내만 표시할 수 있습니다. Chrome에서 시크릿 모드 접근을 허용한 경우에도 동일한 검증을 적용합니다.
 - 사용자가 명시적으로 허용한 사이트의 새 비밀번호 입력창에서 확장 프로그램 생성기를 열 수 있습니다. 생성한 비밀번호를 자동으로 웹사이트나 개발자 서버로 보내지 않습니다.
 - 정렬을 위해 계정 생성·수정 시각을 암호화된 보관함에 포함할 수 있습니다. 최근 사용 정렬을 위해 성공한 자동 채우기의 불투명한 내부 계정 ID 및 시각을 로컬에 최대 1,000개 기록합니다. 이 기록은 Chrome 동기화나 개발자 서버로 보내지 않으며 방문 URL 또는 인증 정보 원문을 저장하지 않습니다. 이 기록은 설정에서 비활성화하거나 삭제할 수 있습니다. 시크릿 모드에서 확장 프로그램 사용을 허용한 경우에도 기록이 남을 수 있습니다. 마지막 백업 다운로드 요청과 동기화 성공 시각, 화면 언어·정렬 등의 설정도 로컬에 저장합니다.
-- 환경설정에서 마스터 비밀번호를 재확인한 후 Secure Vault의 Chrome 동기화 항목만 삭제할 수 있습니다. 현재 기기의 보관함은 유지합니다. 다른 기기의 자동 동기화를 먼저 끄고 백업해야 하며, 삭제 전파·다른 기기의 사본·이전에 내보낸 파일까지 즉시 지워진다는 보장은 없습니다.
+- 환경설정에서 마스터 비밀번호를 재확인한 후 Keymodam의 Chrome 동기화 항목만 삭제할 수 있습니다. 현재 기기의 보관함은 유지합니다. 다른 기기의 자동 동기화를 먼저 끄고 백업해야 하며, 삭제 전파·다른 기기의 사본·이전에 내보낸 파일까지 즉시 지워진다는 보장은 없습니다.
 - GitHub 배포판은 Windows 업데이트 도우미와 고정 GitHub 릴리스 조회를 사용하며, 버전·서명 검증·설치 진행 상태만 전달합니다. Chrome 웹 스토어 빌드에는 이 도우미, Native Messaging 권한 및 GitHub 버전 조회가 포함되지 않습니다.
 
 These additions apply only when the installed version includes the corresponding features.
@@ -130,7 +133,7 @@ These additions apply only when the installed version includes the corresponding
 - On authorized HTTPS pages, login/password/OTP inputs are recognized locally to display an inline account chooser. Filling requires user selection. Locked vaults may show a generic unlock hint on explicitly approved sites, with no account names, usernames, passwords or OTPs. The same protections apply to Chrome-authorized incognito browsing.
 - On explicitly authorized sites, users can open the extension password generator from a new-password field. Generated passwords are not automatically sent to websites or developer servers.
 - Account creation/edit timestamps may be included in the encrypted vault. Successful autofill may record up to 1,000 opaque internal account IDs and timestamps in local storage for recent-use sorting. This history does not contain visited URLs or plaintext credentials and is not synced or transmitted to the developer. Users can disable or clear this history in settings. History can also be recorded if the extension is enabled in incognito mode. Backup download-request times, last successful sync time, language and sorting preferences are also stored locally.
-- After fresh master-password confirmation, users may delete only Secure Vault's Chrome sync entries while retaining the local vault. Disable automatic sync on all other devices and back up first. Deletion propagation, copies on other devices and exported backup files are not guaranteed to be erased immediately.
+- After fresh master-password confirmation, users may delete only Keymodam's Chrome sync entries while retaining the local vault. Disable automatic sync on all other devices and back up first. Deletion propagation, copies on other devices and exported backup files are not guaranteed to be erased immediately.
 - The GitHub distribution uses a Windows update helper and fixed GitHub release lookup; the bridge handles version, verification and install progress, not vault data. The Web Store build excludes that helper, Native Messaging permission and GitHub version checks.
 
 The original Limited Use commitment continues to apply.
@@ -170,3 +173,10 @@ These additions apply when a build containing the corresponding features is inst
 - Different extension IDs for Web Store and standalone installations have separate Chrome storage and sync data. Users can migrate with an encrypted backup without uninstalling the standalone extension first. The Web Store build uses Chrome's update mechanism and excludes the developer update helper and GitHub version checks.
 
 The existing Limited Use commitment continues to apply.
+
+
+## 1.0.4 제품명 변경 / Version 1.0.4 brand change
+
+Secure Vault에서 Keymodam으로 제품명과 아이콘이 변경됩니다. 기존 웹 스토어 등록 항목을 업데이트하는 경우 동일한 확장 프로그램 ID와 기존 저장소를 유지합니다. 이번 변경으로 개인정보 수집 목적, 처리 항목, 보유 기간, 암호화 방식, 동기화 범위 또는 권한이 추가되거나 변경되지 않습니다. 웹 스토어 패키지는 기존과 같이 GitHub 업데이트 코드 및 Windows Native Messaging 도우미를 포함하지 않습니다. 본 방침은 이전 Secure Vault 버전에도 계속 적용됩니다.
+
+The product name and icon change from Secure Vault to Keymodam. Updating the existing Chrome Web Store item retains its extension ID and storage. This branding change does not add or change data collection purposes, data categories, retention, encryption, synchronization scope or permissions. The Web Store package continues to exclude GitHub update code and the Windows native messaging companion. This policy continues to apply to earlier Secure Vault versions.
