@@ -148,3 +148,25 @@ After a user explicitly selects an account and fills its ID, the extension may r
 사용자가 허용된 사이트의 ID 입력창에 직접 입력한 후 클릭, Tab 또는 Enter로 진행할 때, 입력된 ID를 같은 HTTPS 출처의 저장 계정과 기기 내부에서 정확히 비교할 수 있습니다. 일치하는 계정이 하나일 때만 기존 연속 자동 채우기 기능을 시작합니다. ID 비교값은 개발자 서버에 보내거나 동기화하지 않으며, 연속 채우기 상태는 메모리에만 유지됩니다. 기존 잠금, 사이트 접근 권한, 유효 시간과 자동 제출 금지 조건은 그대로 적용됩니다.
 
 After a trusted username edit followed by a user click, Tab or Enter, the entered username may be compared locally with saved accounts for the exact HTTPS origin. Continuation starts only for one exact match. The comparison value is not sent to the developer or synced; continuation state remains in memory. Existing lock, site permission, time limit and no-submit safeguards apply.
+
+---
+
+## 1.0.0 및 해당 기능이 포함된 버전 / Version 1.0.0 and builds containing these features
+
+**추가 안내일 / Notice date: 2026-12-09.** 이 안내는 아래 기능이 포함된 버전을 설치하여 사용할 때 적용됩니다. 스토어 심사 또는 공개가 완료되었다는 뜻은 아닙니다.
+
+- 연속 자동 채우기 상태는 짧은 유효 시간 동안 확장 프로그램 메모리 및 Chrome 세션 저장소에 유지될 수 있습니다. 같은 활성 탭과 정확한 HTTPS 출처에 한정하며, 선택된 내부 계정 ID와 만료·진행 상태 등 필요한 정보만 유지합니다. 평문 비밀번호나 OTP 코드는 이 상태에 저장하지 않습니다.
+- 자동 채우기 진단은 입력값을 채우거나 양식을 제출하지 않고 현재 사이트의 안전한 필드 및 실행 가능 여부를 확인할 수 있습니다. 최근 채우기 진단은 고정된 결과 코드와 시각만 최대 30건 로컬에 저장합니다. URL, 계정명, 계정 ID, 입력값, 비밀번호, OTP, 원문 오류 메시지는 이 기록에 포함하지 않습니다. 사용자는 진단 이력을 삭제하거나 진단 파일로 직접 내보낼 수 있습니다. 진단 정보는 개발자 서버 또는 Chrome 동기화 저장소로 자동 전송하지 않으며 시크릿 모드 사용 시에도 로컬 진단이 남을 수 있습니다.
+- 프로그램 진단은 서비스 워커 응답, 저장소 사용량, 시크릿 모드 허용 여부, 버전, 동기화 및 로컬 백업 상태를 확인합니다. 내보낸 진단 파일에는 정해진 상태 코드와 시각 등 제한된 진단 정보만 포함합니다. 사용자가 직접 공유하는 경우를 제외하고 개발자에게 전송하지 않습니다.
+- 중요 계정의 민감 작업 성공 이력은 별도의 AES-GCM 암호화 로컬 기록으로 최대 100건, 최대 30일 범위에서 관리됩니다. 비밀번호 또는 OTP 값은 기록하지 않으며 동기화하지 않습니다. 자동 로컬 복구는 사용자가 켠 경우에만 암호화된 사본을 설정한 간격 및 개수에 따라 저장합니다. 동기화 충돌을 해결하기 전 양쪽 암호화 원본을 로컬에 보존하고 사용자가 재인증한 뒤 내보낼 수 있습니다. 이전 백업이나 내보낸 파일은 별도로 관리해야 합니다.
+- 웹 스토어판과 기존 설치형 배포판의 확장 프로그램 ID가 다르면 Chrome 저장소와 동기화 데이터가 별도로 관리됩니다. 사용자가 암호화 백업으로 이전할 수 있으며 기존 설치형을 삭제할 필요는 없습니다. 웹 스토어판은 Chrome의 업데이트 기능을 사용하고 개발자 업데이트 도우미 및 GitHub 버전 조회를 포함하지 않습니다.
+
+These additions apply when a build containing the corresponding features is installed and used, not as a claim that Web Store review or publication has been completed.
+
+- Short-lived continuation state may be retained in extension memory and Chrome session storage. It is scoped to the same active tab and exact HTTPS origin, and contains necessary state such as the opaque selected account ID, expiration and progress. Plaintext passwords and OTP codes are not stored in this state.
+- Read-only autofill diagnostics inspect eligible fields and execution availability without filling or submitting values. Up to 30 recent diagnostic entries containing only fixed result codes and timestamps are stored locally. This history excludes URLs, account names and IDs, input values, passwords, OTPs and raw error messages. Users may clear this history or explicitly export a diagnostic file. It is not automatically sent to the developer or Chrome sync storage, and local diagnostics may remain when incognito access is enabled.
+- Program diagnostics inspect service-worker response, storage usage, incognito permission, version, synchronization and local backup status. Exported diagnostic files contain limited diagnostic information such as allowlisted status codes and timestamps. They are not sent to the developer unless the user explicitly shares them.
+- Successful sensitive actions on protected accounts may be recorded in a separate AES-GCM-encrypted local history, bounded to 100 entries and a 30-day window. Password and OTP values are excluded; the history is not synced. Optional automatic local recovery saves encrypted copies according to the user's configured interval and retention count. Conflict resolution preserves both encrypted originals locally for user-authorized export after reauthentication. Earlier backups and exported files must be managed separately.
+- Different extension IDs for Web Store and standalone installations have separate Chrome storage and sync data. Users can migrate with an encrypted backup without uninstalling the standalone extension first. The Web Store build uses Chrome's update mechanism and excludes the developer update helper and GitHub version checks.
+
+The existing Limited Use commitment continues to apply.
