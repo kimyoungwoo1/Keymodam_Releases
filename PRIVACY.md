@@ -225,3 +225,10 @@ The Chrome Web Store User Data Policy and Limited Use commitment above continue 
 보관함이 잠금 해제되어 있고 인라인 자동 채우기가 켜져 있으면, 사용자가 Chrome에서 접근을 허용한 HTTPS 사이트의 로그인 입력란에 저장된 계정이 없어도 아이콘을 표시할 수 있습니다. 이 경우 아이콘 표시용 입력란 구조와 화면 배치를 기기 내에서 검사하며, 아이콘을 클릭하면 등록된 계정이 없다는 안내만 표시합니다. 이 빈 상태 기능은 입력된 ID를 수집하거나 보관함 계정 목록을 페이지에 요청하지 않으며 인증 정보를 채우지 않습니다. 사용자가 별도로 허용한 비밀번호 생성기 및 로그인 저장 제안은 각 기능의 기존 설정과 보호 조건에 따라 동작합니다. 추가 브라우저 권한을 자동으로 요청하지 않습니다. 실제 자동 채우기는 등록된 HTTPS 출처와 일치하는 계정에서만 허용됩니다.
 
 When the vault is unlocked and inline autofill is enabled, the extension may show an icon on login fields of HTTPS sites granted by the user in Chrome, even without a saved account. In this case, field structure and layout are inspected locally; clicking the icon displays only a no-saved-account notice. This empty-state feature does not collect typed usernames, request vault account choices for the page, or fill credentials. Separately enabled password generation and login save offers retain their existing settings and safeguards. No additional browser permissions are automatically requested. Credential autofill remains limited to exact saved HTTPS origins.
+
+
+## 1.0.21 적용 안내 / Notice for version 1.0.21
+
+등록된 계정이 없는 허용된 HTTPS 사이트에서 사용자가 인라인 메뉴의 '계정 추가하기'를 직접 선택하면, 현재 보이는 동일 로그인 양식의 ID와 비밀번호를 기기 내부에서 읽어 등록 확인 팝업으로 전달할 수 있습니다. 후보는 암호화된 세션 저장소에 최대 5분(또는 더 이른 세션 만료 시점) 동안 보관하며 사용자 확인 및 저장 전에는 보관함에 추가하지 않습니다. 취소해도 자동 저장 제안 제외 목록을 변경하지 않습니다. 로그인 성공을 독립적으로 검증하지 않으며 입력란이 불명확하거나 비어 있으면 자동 등록 후보를 만들지 않습니다. 개발자 서버로 전송하지 않으며 별도 권한을 요청하지 않습니다.
+
+On an authorized HTTPS site without a saved account, explicitly selecting Add account from the inline menu may read the currently visible username and password in the same login form locally and pass them to an extension-owned registration review. The candidate is encrypted in session storage for up to five minutes or earlier session expiry; it is not added to the vault until user confirmation and saving. Canceling does not change the automatic save-offer exclusion list. Login success is not independently verified; empty or ambiguous fields do not create a candidate. No developer-server transmission or additional permission request is involved.
