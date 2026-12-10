@@ -2,7 +2,7 @@
 
 Formerly Secure Vault / 기존 Secure Vault의 새 이름입니다. v1.0.4부터 Keymodam으로 표시됩니다. 기존 설치형 사용자는 재설치 없이 업데이트하며, 기존 웹스토어 등록 항목의 업데이트는 동일한 확장 프로그램 ID를 유지합니다.
 
-웹사이트 로그인 정보와 TOTP를 로컬 암호화 보관함에서 관리합니다. / Manage website credentials and TOTP in a locally encrypted vault.
+웹사이트 로그인 정보와 TOTP를 로컬 암호화 보관함에서 관리하는 개인 개발자의 무료 도구입니다. 모든 사이트 호환성이나 완벽한 보안·복구를 보장하지 않습니다. / A free tool by an independent developer for managing website credentials and TOTP in a locally encrypted vault. Universal compatibility, complete security and recovery are not guaranteed.
 
 ## 다운로드 / Download
 
@@ -10,6 +10,7 @@ Formerly Secure Vault / 기존 Secure Vault의 새 이름입니다. v1.0.4부터
 - [전체 버전 및 변경 이력 / All releases](https://github.com/kimyoungwoo1/Secure_Vault_Releases/releases)
 - Chrome 웹 스토어: 공식 게시가 확인된 후 등록 링크를 제공합니다. / Store link will be added after publication is verified.
 - [개인정보처리방침 / Privacy Policy](PRIVACY.md)
+- [무료 이용약관 및 안전 사용 안내 / Free Software Terms and Safe-use Guidance](TERMS.md)
 
 > Preview: use synthetic/test accounts until installation, update, multi-device sync and security validation are complete. Windows installer is not Authenticode signed. Do not bypass company policy or Windows security warnings. RSA-signed update metadata is not an OS code-signing certificate.
 
