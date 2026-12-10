@@ -218,3 +218,10 @@ The absence of a developer-operated vault collection server does not exclude pro
 If you contact the publisher, your contact details and message may be received for support and security response. They are used only as needed for those purposes and should be deleted without undue delay when no longer needed, except where retention is required by law or necessary for resolving disputes. You may request access, correction or deletion of support information and exercise applicable privacy rights using the publisher contact. Manage vault data through the extension because the developer cannot directly access or alter it. Users under 14 should consult a parent or guardian and follow applicable guardian procedures for inquiries.
 
 The Chrome Web Store User Data Policy and Limited Use commitment above continue to apply.
+
+
+## 1.0.20 적용 안내 / Notice for version 1.0.20
+
+보관함이 잠금 해제되어 있고 인라인 자동 채우기가 켜져 있으면, 사용자가 Chrome에서 접근을 허용한 HTTPS 사이트의 로그인 입력란에 저장된 계정이 없어도 아이콘을 표시할 수 있습니다. 이 경우 아이콘 표시용 입력란 구조와 화면 배치를 기기 내에서 검사하며, 아이콘을 클릭하면 등록된 계정이 없다는 안내만 표시합니다. 이 빈 상태 기능은 입력된 ID를 수집하거나 보관함 계정 목록을 페이지에 요청하지 않으며 인증 정보를 채우지 않습니다. 사용자가 별도로 허용한 비밀번호 생성기 및 로그인 저장 제안은 각 기능의 기존 설정과 보호 조건에 따라 동작합니다. 추가 브라우저 권한을 자동으로 요청하지 않습니다. 실제 자동 채우기는 등록된 HTTPS 출처와 일치하는 계정에서만 허용됩니다.
+
+When the vault is unlocked and inline autofill is enabled, the extension may show an icon on login fields of HTTPS sites granted by the user in Chrome, even without a saved account. In this case, field structure and layout are inspected locally; clicking the icon displays only a no-saved-account notice. This empty-state feature does not collect typed usernames, request vault account choices for the page, or fill credentials. Separately enabled password generation and login save offers retain their existing settings and safeguards. No additional browser permissions are automatically requested. Credential autofill remains limited to exact saved HTTPS origins.
