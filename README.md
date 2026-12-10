@@ -6,8 +6,8 @@ Formerly Secure Vault / 기존 Secure Vault의 새 이름입니다. v1.0.4부터
 
 ## 다운로드 / Download
 
-- [최신 Windows Preview 릴리스 / Latest Windows preview release](https://github.com/kimyoungwoo1/Secure_Vault_Releases/releases/latest)
-- [전체 버전 및 변경 이력 / All releases](https://github.com/kimyoungwoo1/Secure_Vault_Releases/releases)
+- [최신 Windows Preview 릴리스 / Latest Windows preview release](https://github.com/kimyoungwoo1/Keymodam_Releases/releases/latest)
+- [전체 버전 및 변경 이력 / All releases](https://github.com/kimyoungwoo1/Keymodam_Releases/releases)
 - Chrome 웹 스토어: 공식 게시가 확인된 후 등록 링크를 제공합니다. / Store link will be added after publication is verified.
 - [개인정보처리방침 / Privacy Policy](PRIVACY.md)
 - [무료 이용약관 및 안전 사용 안내 / Free Software Terms and Safe-use Guidance](TERMS.md)
