@@ -3,9 +3,14 @@
 기존 Secure Vault의 새 제품명입니다. / Keymodam is the new name of Secure Vault.
 
 **시행일 / Effective date:** 2026-12-03  
+**최종 개정일 / Last updated:** 2026-12-10  
 **제품명 변경 안내 / Brand notice:** 2026-12-09  
 **적용 대상 / Scope:** Keymodam (기존 Secure Vault) Chrome 웹 스토어 버전 v0.1.51 및 후속 버전 (아래 버전별 추가 안내 참조)  
 **운영자 / Publisher:** Keymodam 개인 개발자
+
+본 프로그램은 개인 개발자가 무료로 제공하는 도구입니다. 별도 유료 구독이나 결제 기능을 제공하지 않습니다. 이용 조건과 보안상 한계는 [이용약관 및 안전 사용 안내](TERMS.md)를 참조하십시오.
+
+This is a free tool provided by an independent developer, without a paid subscription or payment feature. See the [Terms and safe-use guidance](TERMS.md).
 
 ## 한국어
 
@@ -49,7 +54,7 @@ Chrome 동기화가 활성화되어 있으면 Google이 제공하는 동기화 �
 
 로컬 보관함은 사용자가 항목을 수정·삭제하거나 확장 프로그램을 제거하기 전까지 해당 Chrome 프로필에 보관됩니다. 사용자는 보관함에서 자신의 정보를 열람, 수정, 삭제하고 암호화 백업으로 내보낼 수 있습니다. 복구, 압축, 비밀번호 변경 및 동기화 충돌 해결을 위해 이전 암호화 사본 또는 체크포인트가 로컬에 남을 수 있습니다.
 
-동기화를 끄면 자동 동기화가 중지되지만 이미 동기화된 데이터나 다른 기기의 사본까지 즉시 삭제되는 것은 아닙니다. 동기화 데이터를 완전히 제거하려는 경우 다른 기기의 동기화 상태와 Google 계정의 Chrome 동기화 데이터 관리 기능도 확인해야 합니다. 이 버전은 개별 확장 프로그램의 원격 동기화 데이터 전체를 즉시 삭제하는 별도 기능을 제공하지 않습니다. 전체 Chrome 동기화 데이터 삭제는 다른 Chrome 데이터에도 영향을 줄 수 있으므로 주의해야 합니다. 사용자가 직접 내보낸 백업 파일도 별도로 삭제해야 합니다.
+동기화를 끄면 자동 동기화가 중지되지만 이미 동기화된 데이터나 다른 기기의 사본까지 즉시 삭제되는 것은 아닙니다. 동기화 데이터를 완전히 제거하려는 경우 다른 기기의 동기화 상태와 Google 계정의 Chrome 동기화 데이터 관리 기능도 확인해야 합니다. 이전 버전에는 개별 확장 프로그램의 원격 동기화 데이터 전체를 삭제하는 별도 기능이 없었으나, 해당 기능이 포함된 후속 버전에서는 아래 v0.1.58 추가 안내를 참조하십시오. 전체 Chrome 동기화 데이터 삭제는 다른 Chrome 데이터에도 영향을 줄 수 있으므로 주의해야 합니다. 사용자가 직접 내보낸 백업 파일도 별도로 삭제해야 합니다.
 
 개발자는 사용자의 마스터 비밀번호나 보관함을 별도로 보유하지 않으므로 분실한 마스터 비밀번호를 재설정하여 기존 암호화 보관함을 복호화할 수 없습니다. 보관함 관리 또는 개인정보 관련 문의는 아래 연락처를 이용할 수 있습니다.
 
@@ -99,7 +104,7 @@ Users can disable optional features or revoke permissions in extension or Chrome
 
 The local vault remains in the Chrome profile until the user edits/deletes entries or removes the extension. Users can view, modify, delete and export their credentials. Encrypted recovery copies and synchronization checkpoints may remain locally for recovery, compression, rekeying and conflict resolution.
 
-Disabling automatic sync does not immediately erase previously synced data or other device copies. For complete removal, users should also review other devices and their Google account's Chrome sync data controls. This version does not provide a dedicated immediate purge of all remote extension sync data. Clearing all Chrome sync data may affect other Chrome data. Exported backup files must be deleted separately by the user.
+Disabling automatic sync does not immediately erase previously synced data or other device copies. For complete removal, users should also review other devices and their Google account's Chrome sync data controls. Earlier versions did not provide a dedicated purge of remote extension sync data; see the v0.1.58 notice below for builds that include targeted deletion. Clearing all Chrome sync data may affect other Chrome data. Exported backup files must be deleted separately by the user.
 
 The developer does not hold a recovery copy of the master password or vault and cannot decrypt the vault after loss of its master password.
 
@@ -180,3 +185,36 @@ The existing Limited Use commitment continues to apply.
 Secure Vault에서 Keymodam으로 제품명과 아이콘이 변경됩니다. 기존 웹 스토어 등록 항목을 업데이트하는 경우 동일한 확장 프로그램 ID와 기존 저장소를 유지합니다. 이번 변경으로 개인정보 수집 목적, 처리 항목, 보유 기간, 암호화 방식, 동기화 범위 또는 권한이 추가되거나 변경되지 않습니다. 웹 스토어 패키지는 기존과 같이 GitHub 업데이트 코드 및 Windows Native Messaging 도우미를 포함하지 않습니다. 본 방침은 이전 Secure Vault 버전에도 계속 적용됩니다.
 
 The product name and icon change from Secure Vault to Keymodam. Updating the existing Chrome Web Store item retains its extension ID and storage. This branding change does not add or change data collection purposes, data categories, retention, encryption, synchronization scope or permissions. The Web Store package continues to exclude GitHub update code and the Windows native messaging companion. This policy continues to apply to earlier Secure Vault versions.
+
+
+---
+
+## 1.0.13 및 해당 기능이 포함된 버전 / Version 1.0.13 and builds containing these features
+
+**안내일 / Notice date: 2026-12-10**
+
+- 사용자가 허용한 HTTPS 사이트의 활성 탭에서 비밀번호 변경 양식의 필드 속성, 라벨, 제출 버튼, 관련 계정 ID 및 입력값을 기기 내부에서 처리합니다. 변경 대상 계정은 동일 출처와 저장된 비밀번호 또는 식별 가능한 계정 ID를 비교하여 판단합니다. 계정 식별이 불확실한 경우 저장 제안을 하지 않을 수 있습니다.
+- 사용자가 신규 비밀번호 입력란에서 저장 계정을 직접 선택하면 같은 양식의 확인 입력란도 채울 수 있습니다. 자동으로 채운 확인 입력란은 신규 비밀번호 수정에 따라 갱신될 수 있습니다. 웹사이트에 양식을 자동 제출하지 않습니다.
+- 변경 성공·실패 여부를 판단하기 위해 허용된 출처의 화면 상태와 관련 메시지를 기기 내에서 검사합니다. 일부 지원 사이트에서는 성공 메시지를 인식한 뒤 확인 체크박스 없이 저장 제안을 표시하지만, 사용자가 저장 버튼을 선택해야 보관함이 변경됩니다. 메시지 인식은 서버의 실제 성공이나 계정 소유권을 독립적으로 검증하는 기능이 아닙니다.
+- 변경 후보의 새 비밀번호는 암호화된 세션 저장소에 최대 5분(또는 그 이전의 잠금 세션 만료 시점) 동안 보관될 수 있습니다. 기존 비밀번호 비교와 화면 메시지 검사는 기기 내부에서 수행하며 개발자 서버로 전송하지 않습니다.
+- 자동 채우기 및 변경 감지는 모든 웹사이트에서 동일하게 동작하지 않습니다. 승인된 웹사이트가 입력값을 읽을 수 있고, 악성 웹사이트·확장 프로그램·기기 침해 또는 사용자 오입력 등의 위험이 존재합니다. 사용자에게 표시된 계정, 출처 및 변경 결과를 확인한 뒤 저장하십시오.
+
+### 개인정보 문의 및 외부 서비스에 대한 보충 안내
+
+개발자가 별도의 보관함 수집 서버를 운영하지 않는다는 설명은 Google Chrome 동기화, 웹 스토어, GitHub 배포 서비스 또는 사용자가 선택한 웹사이트에 의한 정보 처리가 없다는 뜻이 아닙니다. 해당 외부 서비스는 자체 정책에 따라 접속 기록 등 정보를 처리할 수 있으며, Chrome 동기화 데이터가 해외에서 처리될 가능성이 있습니다. 개발자는 Google의 실제 서버 소재지나 보유 기간을 독립적으로 확인하거나 통제하지 않습니다. 동기화가 필요하지 않으면 로컬 전용 사용을 선택하십시오.
+
+사용자가 게시자 연락처를 통해 문의하는 경우 회신에 필요한 연락처 및 문의 내용이 개발자에게 전달될 수 있습니다. 문의 처리 및 보안 문제 대응에 필요한 범위로만 이용하고, 목적 달성 후 법령상 보존 의무나 분쟁 대응에 필요한 경우를 제외하고 지체 없이 삭제하는 것을 원칙으로 합니다. 해당 정보의 열람·정정·삭제 등 적용 법령상 권리 행사는 게시자 연락처로 요청할 수 있습니다. 보관함 자체는 개발자가 직접 조회·정정·삭제할 수 없으므로 확장 프로그램의 관리 기능을 이용하십시오. 만 14세 미만 사용자는 보호자와 함께 사용 여부를 판단하고 문의 시 필요한 법정대리인 절차를 따르십시오.
+
+### English supplemental notice
+
+- On authorized HTTPS sites in the active tab, password-change field attributes, labels, submission controls, relevant account identifiers and entered values may be processed locally. Account matching uses the exact origin and a stored password or identifiable account ID; ambiguous cases may be declined.
+- When the user selects a saved account in a new-password field, an eligible confirmation field in the same form may also be filled and kept in sync with subsequent edits. Forms are not submitted automatically.
+- The extension inspects page states and relevant messages locally to infer change outcomes. On certain supported sites, a recognized success message enables a save prompt without an extra checkbox. Saving still requires user approval. A page message is not independent verification of server-side success or account ownership.
+- Encrypted password-change candidates may remain in session storage for up to five minutes or until the earlier session expiration. Old-password comparison and message inspection occur on the device, without transmission to a developer server.
+- Compatibility and security are not guaranteed for every site. Authorized websites may read filled values. Malicious pages, extensions, compromised devices and user mistakes remain risks. Verify the origin, account and actual change result before saving.
+
+The absence of a developer-operated vault collection server does not exclude processing by Google Chrome Sync, the Web Store, GitHub distribution services or destination websites under their own policies. Chrome Sync data may be processed internationally; the developer does not independently verify or control Google's server locations or retention. Local-only operation is available.
+
+If you contact the publisher, your contact details and message may be received for support and security response. They are used only as needed for those purposes and should be deleted without undue delay when no longer needed, except where retention is required by law or necessary for resolving disputes. You may request access, correction or deletion of support information and exercise applicable privacy rights using the publisher contact. Manage vault data through the extension because the developer cannot directly access or alter it. Users under 14 should consult a parent or guardian and follow applicable guardian procedures for inquiries.
+
+The Chrome Web Store User Data Policy and Limited Use commitment above continue to apply.
